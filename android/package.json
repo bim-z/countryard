@@ -1,0 +1,16 @@
+{
+  "name": "countryard-android",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "rspeedy dev",
+    "build": "rspeedy build"
+  },
+  "dependencies": {
+    "@lynx-js/react": "*",
+    "lynx": "*"
+  },
+  "devDependencies": {
+    "@lynx-js/rspeedy": "*"
+  }
+}
