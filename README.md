@@ -1,8 +1,6 @@
 Countryard
 ==========
 
-Flash isohybrid OS images to SD cards or USB flash drives.
-
 Simple as Etcher or dd. No settings. Fast native writes.
 
 Platforms
